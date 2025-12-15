@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brawl Stars - Dokunmatik Uygulama</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>⭐ BRAWL STARS ⭐</h1>
+            <p class="subtitle">Dokunmatik İnteraktif Uygulama</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Character Selection Section -->
+            <section class="characters-section">
+                <h2>Karakterleri Seç</h2>
+                <div class="characters-grid">
+                    <div class="character-card" data-character="leon">
+                        <div class="character-image">🦎</div>
+                        <h3>Leon</h3>
+                        <p class="rarity">Efsanevi</p>
+                    </div>
+                    <div class="character-card" data-character="spike">
+                        <div class="character-image">🌵</div>
+                        <h3>Spike</h3>
+                        <p class="rarity">Efsanevi</p>
+                    </div>
+                    <div class="character-card" data-character="colt">
+                        <div class="character-image">🔫</div>
+                        <h3>Colt</h3>
+                        <p class="rarity">Nadir</p>
+                    </div>
+                    <div class="character-card" data-character="shelly">
+                        <div class="character-image">🦫</div>
+                        <h3>Shelly</h3>
+                        <p class="rarity">Başlangıç</p>
+                    </div>
+                    <div class="character-card" data-character="bull">
+                        <div class="character-image">🐂</div>
+                        <h3>Bull</h3>
+                        <p class="rarity">Nadir</p>
+                    </div>
+                    <div class="character-card" data-character="bea">
+                        <div class="character-image">🐝</div>
+                        <h3>Bea</h3>
+                        <p class="rarity">Efsanevi</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Selected Character Display -->
+            <section class="selected-character">
+                <h2>Seçilen Karakter</h2>
+                <div class="character-display">
+                    <div class="display-image" id="displayImage">👋</div>
+                    <div class="character-info">
+                        <h3 id="characterName">Bir karakter seç</h3>
+                        <p id="characterRarity" class="rarity"></p>
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="stat-label">Sağlık</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" id="healthBar"></div>
+                                </div>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Hasar</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" id="damageBar"></div>
+                                </div>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Hız</span>
+                                <div class="stat-bar">
+                                    <div class="stat-fill" id="speedBar"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interactive Game Area -->
+            <section class="game-area">
+                <h2>Dokunmatik Oyun Alanı</h2>
+                <div class="game-canvas" id="gameCanvas">
+                    <div class="game-message">Bir karakter seç ve dokunmatik alanda oyna!</div>
+                    <div class="touch-indicator" id="touchIndicator"></div>
+                </div>
+                <div class="game-stats">
+                    <p>Dokunma Sayısı: <span id="touchCount">0</span></p>
+                    <p>Puan: <span id="score">0</span></p>
+                </div>
+            </section>
+
+            <!-- Controls -->
+            <section class="controls">
+                <button class="btn btn-primary" id="resetBtn">Sıfırla</button>
+                <button class="btn btn-secondary" id="soundBtn">🔊 Ses Aç/Kapat</button>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Brawl Stars © Supercell | Fan-Made Interactive App</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
